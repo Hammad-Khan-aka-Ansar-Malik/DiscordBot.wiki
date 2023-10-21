@@ -1,1 +1,1 @@
-This is a collaborative project between Me and my friend @dragonn. The bot belongs to him and most of the code as well, my contribution is introducing new features and helping with the server with its administrative tasks.
+This is a collaborative project between Me and my friend [dragonn](https://github.com/DR4G0NN-0). The bot belongs to him and most of the code as well, my contribution is introducing new features and helping with the server with its administrative tasks.
