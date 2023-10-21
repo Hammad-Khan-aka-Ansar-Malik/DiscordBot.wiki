@@ -1,0 +1,1 @@
+This is a collaborative project between Me and my friend @dragonn. The bot belongs to him and most of the code as well, my contribution is introducing new features and helping with the server with its administrative tasks.
